@@ -1,0 +1,38 @@
+{
+ "name": "DREAMS MARKET – Store Transfer",
+ "short_name": "Dreams Transfer",
+ "description": "نقل وتوزيع المنتجات بين فروع دريم",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "lang": "ar",
+ "dir": "rtl",
+ "theme_color": "#0755C9",
+ "background_color": "#FFFFFF",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "./",
+ "categories": [
+  "business",
+  "productivity"
+ ]
+}

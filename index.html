@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>DREAMS MARKET – Store Transfer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0755C9">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-startup-image" href="splash-1320x2868.jpg" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1206x2622.jpg" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1290x2796.jpg" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1179x2556.jpg" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1170x2532.jpg" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1080x2340.jpg" media="(device-width:360px) and (device-height:780px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1242x2688.jpg" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-828x1792.jpg" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1125x2436.jpg" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1242x2208.jpg" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-750x1334.jpg" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-640x1136.jpg" media="(device-width:320px) and (device-height:568px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-2048x2732.jpg" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1668x2388.jpg" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1640x2360.jpg" media="(device-width:820px) and (device-height:1180px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1668x2224.jpg" media="(device-width:834px) and (device-height:1112px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1620x2160.jpg" media="(device-width:810px) and (device-height:1080px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1536x2048.jpg" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<link rel="apple-touch-startup-image" href="splash-1488x2266.jpg" media="(device-width:744px) and (device-height:1133px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dreams Transfer">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--p:#0755C9;--d:#063B91;--l:#168BE5;--t:#172B4D;--g:#20A464;--o:#F0A43A;--r:#DC4545;--bg:#FFFFFF}
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;background:var(--bg);color:var(--t)}
+#splash{position:fixed;inset:0;background:#fff;z-index:99;display:flex;align-items:center;justify-content:center;transition:opacity .5s}
+#splash.hide{opacity:0;pointer-events:none}
+#splash img{width:100%;height:100%;object-fit:contain;max-width:100vmin;max-height:100vmin}
+header{background:var(--p);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5}
+header img{width:40px;height:40px;border-radius:10px}
+header h1{font-size:16px;margin:0;flex:1;line-height:1.3}
+#lang{background:#fff;color:var(--p);border:0;border-radius:8px;padding:8px 12px;font-weight:700;font-size:14px;cursor:pointer}
+main{max-width:760px;margin:auto;padding:14px 14px calc(90px + env(safe-area-inset-bottom))}
+section{display:none}section.on{display:block}
+nav{position:fixed;bottom:0;inset-inline:0;background:var(--p);display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;border:0;background:none;padding:11px 4px;font:inherit;font-size:13px;color:rgba(255,255,255,.72);cursor:pointer}
+nav button.on{color:#fff;font-weight:700;box-shadow:inset 0 3px 0 #fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 1px 4px rgba(6,59,145,.12);border:1px solid #e3eaf6;margin-bottom:12px}
+.stat b{display:block;font-size:24px}.stat span{font-size:13px;opacity:.75}
+.s1 b{color:var(--o)}.s2 b{color:var(--g)}.s3 b{color:var(--r)}
+h2{font-size:16px;margin:0 0 10px;color:var(--d)}
+label{display:block;font-size:13px;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:11px;border:1px solid #cfd8e8;border-radius:8px;font:inherit;background:#fff}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.row3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}
+.btn{width:100%;margin-top:12px;background:var(--p);color:#fff;border:0;border-radius:10px;padding:13px;font-size:15px;font-weight:700;cursor:pointer}
+.btn.alt{background:#fff;color:var(--p);border:1px solid var(--p)}
+.sm{border:0;border-radius:8px;padding:8px 12px;color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.tag{padding:3px 10px;border-radius:20px;font-size:12px;color:#fff;white-space:nowrap}
+.pending{background:var(--o)}.received{background:var(--g)}.rejected{background:var(--r)}
+.it{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #e6ecf6;font-size:14px;gap:8px}
+.tr{cursor:pointer}.tr .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tr small{opacity:.7;display:block;margin-top:3px}.det{display:none;margin-top:10px}.tr.open .det{display:block}
+.acts{display:flex;gap:8px;margin-top:10px}.acts .sm{flex:1}
+.empty{text-align:center;padding:18px;opacity:.6}
+nav svg{display:block;margin:0 auto 3px;width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ban{background:var(--p);color:#fff;border-radius:14px;padding:16px;margin-bottom:14px;display:flex;gap:12px;align-items:center}.ban img{width:56px;height:56px;border-radius:14px}.ban b{font-size:17px}.ban span{display:block;font-size:13px;opacity:.92;margin-top:4px;line-height:1.5}
+.tbl{display:none}.tbl table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(6,59,145,.12);font-size:14px}.tbl th{background:var(--p);color:#fff;padding:10px;text-align:start}.tbl td{padding:10px;border-bottom:1px solid #e6ecf6;vertical-align:top}.tbl .sm{margin:2px}
+@media(min-width:800px){main{max-width:1040px}.cards{display:none}.tbl{display:block}.stats{gap:16px}}
+#auth{position:fixed;inset:0;background:var(--bg);z-index:90;display:none;align-items:center;justify-content:center;padding:20px;overflow:auto}#auth.on{display:flex}#auth .card{width:100%;max-width:380px;text-align:center}#auth img{width:84px;height:84px;border-radius:18px;margin-bottom:8px}#auth .err{color:var(--r);font-size:13px;min-height:18px;margin-top:8px}
+.who{font-size:12px;max-width:80px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}header .out{background:transparent;color:#fff;border:1px solid #fff;border-radius:8px;padding:7px 10px;font:inherit;font-size:13px;cursor:pointer}
+.stat svg{display:block;width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}.s1 svg{color:var(--o)}.s2 svg{color:var(--g)}.s3 svg{color:var(--r)}
+:focus-visible{outline:3px solid var(--l);outline-offset:2px}
+@media print{header,nav,.noprint{display:none!important}}
+#toast{position:fixed;bottom:84px;inset-inline:16px;background:var(--d);color:#fff;padding:12px;border-radius:10px;display:none;z-index:60;text-align:center;font-size:14px}
+.acts.w{flex-wrap:wrap}.acts.w .sm{flex:1 1 45%}#auth .btn.alt{margin-top:8px}
+</style>
+</head>
+<body>
+<div id="splash"><picture>
+<source media="(min-width:1100px)" srcset="splash-desktop.webp" type="image/webp">
+<source media="(min-width:600px)" srcset="splash-tablet.webp" type="image/webp">
+<img src="splash-mobile.webp" alt="DREAMS MARKET"></picture></div>
+<div id="auth"><div class="card"><img src="dreams-market-icon.webp" alt=""><h2 data-i="login"></h2>
+<div style="text-align:start"><label data-i="uname"></label><input id="un" autocomplete="username" autocapitalize="none" autocorrect="off"><label data-i="pass"></label><input id="pw" type="password" autocomplete="current-password"></div>
+<div id="cfgbox" style="display:none;text-align:start"><label data-i="cfgu"></label><input id="cu" dir="ltr" placeholder="https://xxxx.supabase.co" autocapitalize="none"><label data-i="cfgk"></label><input id="ck" dir="ltr" placeholder="eyJ..." autocapitalize="none"><button class="btn alt" id="cs" data-i="cfgs"></button></div>
+<div class="err" id="ae"></div><button class="btn" id="ab" data-i="loginbtn"></button>
+<button class="btn alt" id="lang0">EN</button></div></div>
+<header><img src="dreams-market-icon.webp" alt=""><h1 data-i="brand"></h1><span class="who" id="who"></span><button id="lang" aria-label="Language / اللغة">EN</button><button class="out" id="out" data-i="logout"></button></header>
+<main>
+<section id="new"><div class="card"><h2 data-i="t_new"></h2>
+<div class="row"><div><label data-i="from"></label><select id="from"></select></div><div><label data-i="to"></label><select id="to"></select></div></div>
+<label data-i="items"></label>
+<input id="pn" data-ph="prod">
+<div class="row"><input id="pw_" inputmode="decimal" data-ph="wkg"><input id="pq" type="number" min="1" inputmode="numeric" data-ph="qty"></div>
+<button class="btn alt" id="addit" data-i="add"></button><div id="cur"></div>
+<div class="it"><b data-i="tu"></b><b id="tu">0</b></div><div class="it"><b data-i="tw"></b><b id="twt">0</b></div>
+<button class="btn" id="send" data-i="submit"></button></div></section>
+<section id="list"><div class="card"><div class="row"><select id="sf"></select><button class="btn alt" style="margin:0" id="rf" data-i="refresh"></button></div></div><div id="rows"></div></section>
+<section id="brs"><div class="card"><h2 data-i="t_brs"></h2><div id="bl"></div>
+<label data-i="bn"></label><input id="bna"><label data-i="bne"></label><input id="bne_"><button class="btn" id="badd" data-i="addb"></button></div></section>
+</main>
+<nav id="nav"></nav>
+<div id="toast"></div>
+<script src="config.js"></script>
+<script>
+const C=(()=>{let l={};try{l=JSON.parse(localStorage.getItem('dm_cfg'))||{}}catch(e){}const w=window.DM_CONFIG||{},ok=o=>o.url&&o.key&&!/YOUR-/.test(o.url+o.key);return ok(w)?w:(ok(l)?l:w)})(),$=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const T={ar:{brand:"هايبر ماركت دريم",login:"تسجيل الدخول",uname:"اسم المستخدم",pass:"كلمة المرور",loginbtn:"دخول",logout:"خروج",bad:"اسم المستخدم أو كلمة المرور غير صحيحة",t_new:"طلب نقل جديد",t_mine:"طلباتي",t_all:"الطلبات",t_brs:"الفروع",from:"من فرع",to:"إلى فرع",prod:"اسم المنتج",wkg:"الوزن (كجم)",qty:"الكمية",add:"إضافة منتج",submit:"إرسال الطلب",sent:"تم إرسال الطلب",items:"المنتجات",tw:"إجمالي الوزن (كجم)",tu:"إجمالي الوحدات",kg:"كجم",pending:"قيد المراجعة",approved:"تمت الموافقة",rejected:"مرفوض",allst:"كل الحالات",empty:"لا توجد طلبات",approve:"موافقة",reject:"رفض",reasonq:"سبب الرفض (اختياري):",reason:"سبب الرفض",dec:"القرار بواسطة",pdf:"تحميل PDF",pdfs:"مشاركة PDF",xl:"تحميل Excel",xls:"مشاركة Excel",err:"اختر فرعين مختلفين وأضف منتجًا واحدًا على الأقل",err2:"أدخل اسم المنتج ووزنًا وكمية صحيحة",noc:"لم يتم ضبط الاتصال بقاعدة البيانات (ملف config.js)",bn:"اسم الفرع بالعربي",bne:"اسم الفرع بالإنجليزي (اختياري)",addb:"إضافة فرع",del:"حذف",refresh:"تحديث",date:"التاريخ",num:"رقم الطلب",st:"الحالة",chef:"الشيف",mgr:"مدير القسم",product:"المنتج",uw:"وزن الوحدة",total:"الإجمالي",sig1:"توقيع الشيف",sig2:"اعتماد مدير القسم",invoice:"فاتورة نقل منتجات",dl:"تم تنزيل الملف (المشاركة غير مدعومة هنا)",wait:"جارٍ التحضير…",sentby:"المرسل",nobr:"أضف فروعًا أولًا",cfgu:"رابط المشروع (Project URL)",cfgk:"المفتاح العام (anon public key)",cfgs:"حفظ الإعدادات",cfgbad:"الرابط أو المفتاح غير صحيح",cfgsr:"هذا مفتاح service_role السري. لا تستخدمه هنا، استخدم anon public"},
+en:{brand:"DREAMS MARKET",login:"Sign in",uname:"Username",pass:"Password",loginbtn:"Sign in",logout:"Sign out",bad:"Wrong username or password",t_new:"New transfer",t_mine:"My requests",t_all:"Requests",t_brs:"Branches",from:"From branch",to:"To branch",prod:"Product name",wkg:"Weight (KG)",qty:"Quantity",add:"Add product",submit:"Submit request",sent:"Request submitted",items:"Products",tw:"Total weight (KG)",tu:"Total units",kg:"KG",pending:"Pending",approved:"Approved",rejected:"Rejected",allst:"All statuses",empty:"No requests",approve:"Approve",reject:"Reject",reasonq:"Rejection reason (optional):",reason:"Rejection reason",dec:"Decided by",pdf:"Download PDF",pdfs:"Share PDF",xl:"Download Excel",xls:"Share Excel",err:"Choose two different branches and add at least one product",err2:"Enter product name, a valid weight and quantity",noc:"Database connection is not configured (config.js)",bn:"Branch name (Arabic)",bne:"Branch name (English, optional)",addb:"Add branch",del:"Delete",refresh:"Refresh",date:"Date",num:"Transfer no.",st:"Status",chef:"Chef",mgr:"Department manager",product:"Product",uw:"Unit weight",total:"Total",sig1:"Chef signature",sig2:"Manager approval",invoice:"Product Transfer Invoice",dl:"File downloaded (sharing not supported here)",wait:"Preparing…",sentby:"Sender",nobr:"Add branches first",cfgu:"Project URL",cfgk:"anon public key",cfgs:"Save settings",cfgbad:"Invalid URL or key",cfgsr:"This is the secret service_role key. Do not use it here, use the anon public key"}};
+let L=localStorage.getItem('lang')||'ar',sess=null,me=null,BR=[],TR=[],cur=[],tab='',cid=null,busy=false;const OPEN=new Set();
+try{sess=JSON.parse(localStorage.getItem('dm_sess'))}catch(e){}
+const tx=()=>T[L],nf=v=>Number(v).toLocaleString('en',{maximumFractionDigits:3}),fmt=d=>d?new Date(d).toLocaleString(L=='ar'?'ar-EG':'en-GB',{dateStyle:'short',timeStyle:'short'}):'';
+const bn=b=>b?(L=='ar'?b.name_ar:(b.name_en||b.name_ar)):'-',uuid=()=>crypto.randomUUID?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c=='x'?r:r&3|8).toString(16)});
+function toast(m){const e=$('toast');e.textContent=m;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',3500)}
+const cfgOk=()=>C.url&&C.key&&!/YOUR-/.test(C.url+C.key);
+async function raw(p,o={}){return fetch(C.url+p,{method:o.method||'GET',headers:{apikey:C.key,'Content-Type':'application/json',Authorization:'Bearer '+(sess?sess.access_token:C.key)},body:o.body})}
+async function refresh(){if(!sess)return false;const r=await fetch(C.url+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:C.key,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:sess.refresh_token})});if(!r.ok){sess=null;localStorage.removeItem('dm_sess');return false}const j=await r.json();sess={access_token:j.access_token,refresh_token:j.refresh_token,uid:sess.uid};localStorage.setItem('dm_sess',JSON.stringify(sess));return true}
+async function api(p,o){let r=await raw(p,o);if(r.status==401&&await refresh())r=await raw(p,o);if(!r.ok){let m='';try{m=(await r.json()).message||''}catch(e){}throw new Error(m||'HTTP '+r.status)}const x=await r.text();return x?JSON.parse(x):null}
+/* ---------- auth ---------- */
+async function login(){const u=$('un').value.trim().toLowerCase().replace(/[^a-z0-9._-]/g,''),p=$('pw').value;$('ae').textContent='';if(!u||!p){$('ae').textContent=tx().bad;return}
+if(!cfgOk()){$('ae').textContent=tx().noc;return}
+try{const r=await fetch(C.url+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:C.key,'Content-Type':'application/json'},body:JSON.stringify({email:u+'@dreams-market.app',password:p})});
+if(!r.ok){$('ae').textContent=tx().bad;return}const j=await r.json();sess={access_token:j.access_token,refresh_token:j.refresh_token,uid:j.user.id};localStorage.setItem('dm_sess',JSON.stringify(sess));$('pw').value='';await boot()}catch(e){$('ae').textContent=e.message}}
+function logout(){sess=null;me=null;localStorage.removeItem('dm_sess');TR=[];showAuth()}
+function showAuth(){$('auth').classList.add('on');$('who').textContent='';$('out').style.display='none';$('nav').innerHTML='';document.querySelectorAll('main section').forEach(s=>s.classList.remove('on'));$('cfgbox').style.display=cfgOk()?'none':'block';if(!cfgOk())$('ae').textContent=tx().noc}
+async function boot(){if(!cfgOk()||!sess){showAuth();return}
+try{const p=await api('/rest/v1/profiles?id=eq.'+sess.uid+'&select=*');me=p&&p[0]}catch(e){me=null}
+if(!me){logout();return}
+$('auth').classList.remove('on');$('out').style.display='';$('who').textContent=me.full_name;buildNav();await loadAll();go(me.role=='manager'?'list':'new')}
+const IC={new:'<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',list:'<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',brs:'<path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a3 3 0 0 0 5 0 3 3 0 0 0 6 0 3 3 0 0 0 5 0M10 20v-5h4v5"/>'};
+function buildNav(){const t=tx(),m=me.role=='manager',a=m?[['list','t_all'],['brs','t_brs']]:[['new','t_new'],['list','t_mine']];
+$('nav').innerHTML=a.map(([k,l])=>`<button data-tab="${k}"><svg viewBox="0 0 24 24">${IC[k]}</svg><span data-i="${l}">${t[l]}</span></button>`).join('');
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.tab))}
+function go(t){tab=t;document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id==t));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab==t));scrollTo(0,0)}
+/* ---------- data ---------- */
+async function loadAll(){if(!me)return;try{const[b,t]=await Promise.all([api('/rest/v1/branches?active=eq.true&order=name_ar'),api('/rest/v1/transfers?select=*,creator:profiles!created_by(full_name),decider:profiles!decided_by(full_name),from:branches!from_branch(name_ar,name_en),to:branches!to_branch(name_ar,name_en),items:transfer_items(*)&order=created_at.desc&limit=300')]);BR=b||[];TR=t||[];renderForm();renderList();renderBr()}catch(e){toast(e.message)}}
+function renderForm(){const f=$('from'),o=$('to'),fv=f.value,ov=o.value,h=BR.map(b=>`<option value="${b.id}">${esc(bn(b))}</option>`).join('');f.innerHTML=h;o.innerHTML=h;if(fv)f.value=fv;if(ov)o.value=ov;if(BR.length>1&&f.value==o.value)o.selectedIndex=1}
+function renderCur(){const t=tx();$('cur').innerHTML=cur.map((k,i)=>`<div class="it"><span>${esc(k.p)}<br><small>${nf(k.w)} ${t.kg} × ${k.q} = <b>${nf(k.w*k.q)} ${t.kg}</b></small></span><button class="sm" style="background:var(--r)" onclick="cur.splice(${i},1);renderCur()" aria-label="${t.del}">✕</button></div>`).join('');
+$('tu').textContent=cur.reduce((a,k)=>a+k.q,0);$('twt').textContent=nf(Math.round(cur.reduce((a,k)=>a+k.w*k.q,0)*1000)/1000)}
+function card(x){const t=tx(),cls={PENDING:'pending',APPROVED:'received',REJECTED:'rejected'}[x.status],st={PENDING:t.pending,APPROVED:t.approved,REJECTED:t.rejected}[x.status],mg=me.role=='manager';
+const its=(x.items||[]).map(k=>`<div class="it"><span>${esc(k.product_name)}</span><span>${nf(k.unit_weight)} ${t.kg} × ${k.quantity} = <b>${nf(k.total_weight)} ${t.kg}</b></span></div>`).join('');
+const b=(c,fn,l)=>`<button class="sm" style="background:${c}" onclick="event.stopPropagation();${fn}">${l}</button>`;
+const acts=mg&&x.status=='PENDING'?`<div class="acts">${b('var(--g)',`decide('${x.id}',true)`,t.approve)}${b('var(--r)',`decide('${x.id}',false)`,t.reject)}</div>`:mg&&x.status=='APPROVED'?`<div class="acts w">${b('var(--p)',`doc('${x.id}','pdf',0)`,t.pdf)}${b('var(--d)',`doc('${x.id}','pdf',1)`,t.pdfs)}${b('var(--g)',`doc('${x.id}','xlsx',0)`,t.xl)}${b('#0b7a4a',`doc('${x.id}','xlsx',1)`,t.xls)}</div>`:'';
+return `<div class="card tr${OPEN.has(x.id)?' open':''}" onclick="tg('${x.id}',this)"><div class="top"><div><b>${esc(x.number)}</b><small>${esc(bn(x.from))} ← ${esc(bn(x.to))}</small><small>${esc(x.creator&&x.creator.full_name||'')} · ${fmt(x.created_at)}</small></div><span class="tag ${cls}">${st}</span></div><div class="det">${its}<div class="it"><b>${t.tw}</b><b>${nf(x.total_weight)} · ${x.total_units}</b></div>${x.status=='REJECTED'&&x.reject_reason?`<small style="color:var(--r)">${t.reason}: ${esc(x.reject_reason)}</small>`:''}${x.decider?`<small>${t.dec}: ${esc(x.decider.full_name)} · ${fmt(x.decided_at)}</small>`:''}${acts}</div></div>`}
+function tg(id,e){e.classList.toggle('open');e.classList.contains('open')?OPEN.add(id):OPEN.delete(id)}
+function renderList(){const t=tx(),v=$('sf').value||'all';$('sf').innerHTML=`<option value="all">${t.allst}</option>`+[['PENDING','pending'],['APPROVED','approved'],['REJECTED','rejected']].map(([k,l])=>`<option value="${k}">${t[l]}</option>`).join('');$('sf').value=v;
+const r=TR.filter(x=>v=='all'||x.status==v);$('rows').innerHTML=r.length?r.map(card).join(''):`<div class="card empty">${t.empty}</div>`}
+function renderBr(){const t=tx();$('bl').innerHTML=BR.map(b=>`<div class="it"><span>${esc(bn(b))}</span><button class="sm" style="background:var(--r)" onclick="delBr('${b.id}')">${t.del}</button></div>`).join('')}
+/* ---------- actions ---------- */
+$('addit').onclick=()=>{const p=$('pn').value.trim(),w=parseFloat(String($('pw_').value).replace(',','.')),q=parseInt($('pq').value,10);if(!p||!(w>0)||!(q>0)){toast(tx().err2);return}cur.push({p,w,q});$('pn').value='';$('pw_').value='';$('pq').value='';renderCur()};
+$('send').onclick=async()=>{if(busy)return;const f=$('from').value,t=$('to').value;if(!cur.length||!f||f==t){toast(tx().err);return}busy=true;$('send').disabled=true;cid=cid||uuid();
+try{const n=await api('/rest/v1/rpc/submit_transfer',{method:'POST',body:JSON.stringify({p_from:f,p_to:t,p_client_id:cid,p_items:cur.map(k=>({name:k.p,weight:k.w,qty:k.q}))})});cid=null;cur=[];renderCur();toast(tx().sent+' '+n);await loadAll();go('list')}catch(e){toast(e.message)}finally{busy=false;$('send').disabled=false}};
+async function decide(id,ok){let reason=null;if(!ok){reason=prompt(tx().reasonq);if(reason===null)return}try{await api('/rest/v1/rpc/decide_transfer',{method:'POST',body:JSON.stringify({p_id:id,p_approve:ok,p_reason:reason})});OPEN.add(id);await loadAll()}catch(e){toast(e.message)}}
+$('badd').onclick=async()=>{const a=$('bna').value.trim();if(!a)return;try{await api('/rest/v1/branches',{method:'POST',body:JSON.stringify({name_ar:a,name_en:$('bne_').value.trim()}),});$('bna').value='';$('bne_').value='';await loadAll()}catch(e){toast(e.message)}};
+async function delBr(id){try{await api('/rest/v1/branches?id=eq.'+id,{method:'PATCH',body:JSON.stringify({active:false})});await loadAll()}catch(e){toast(e.message)}}
+/* ---------- files ---------- */
+function dl(b,n){const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+async function shareFile(b,n){const f=new File([b],n,{type:b.type});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:n});return}catch(e){if(e.name=='AbortError')return}}dl(b,n);toast(tx().dl)}
+async function doc(id,kind,share){const x=TR.find(r=>r.id==id);if(!x||x.status!='APPROVED')return;toast(tx().wait);try{const b=kind=='pdf'?await buildPdf(x):buildXlsx(x),n=x.number+(kind=='pdf'?'.pdf':'.xlsx');share?await shareFile(b,n):dl(b,n);if(!share)$('toast').style.display='none'}catch(e){toast(e.message)}}
+const CT=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+const crc=b=>{let c=-1;for(let i=0;i<b.length;i++)c=CT[(c^b[i])&255]^(c>>>8);return(c^-1)>>>0};
+function zip(fs){const enc=new TextEncoder(),ch=[],cd=[];let o=0;const u16=v=>[v&255,v>>8&255],u32=v=>[v&255,v>>8&255,v>>16&255,v>>>24&255];
+fs.forEach(f=>{const nm=enc.encode(f.n),d=enc.encode(f.d),cr=crc(d);
+const lh=new Uint8Array([0x50,0x4b,3,4,...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0x21),...u32(cr),...u32(d.length),...u32(d.length),...u16(nm.length),...u16(0),...nm]);
+cd.push(new Uint8Array([0x50,0x4b,1,2,...u16(20),...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0x21),...u32(cr),...u32(d.length),...u32(d.length),...u16(nm.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(o),...nm]));ch.push(lh,d);o+=lh.length+d.length});
+const cs=cd.reduce((a,b)=>a+b.length,0);ch.push(...cd,new Uint8Array([0x50,0x4b,5,6,0,0,0,0,...u16(fs.length),...u16(fs.length),...u32(cs),...u32(o),0,0]));
+return new Blob(ch,{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})}
+function buildXlsx(x){const t=tx(),X=s=>String(s==null?'':s).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const cs=(r,s,st)=>`<c r="${r}" t="inlineStr" s="${st}"><is><t xml:space="preserve">${X(s)}</t></is></c>`,cn=(r,v,st,f)=>`<c r="${r}" s="${st}">${f?`<f>${f}</f>`:''}<v>${v}</v></c>`;
+const H=[t.num,t.date,t.from,t.to,t.chef,t.mgr,t.st,t.product,t.uw+' ('+t.kg+')',t.qty,t.total+' ('+t.kg+')'],cols='ABCDEFGHIJK',its=x.items||[],stt={PENDING:t.pending,APPROVED:t.approved,REJECTED:t.rejected}[x.status];
+let rows=`<row r="1" ht="34" customHeight="1">${cs('A1','DREAMS MARKET – هايبر ماركت دريم – '+t.invoice,1)}${[...'BCDEFGHIJK'].map(c=>`<c r="${c}1" s="1"/>`).join('')}</row>`;
+rows+=`<row r="2" ht="32" customHeight="1">${H.map((h,i)=>cs(cols[i]+'2',h,2)).join('')}</row>`;
+its.forEach((k,i)=>{const r=i+3;rows+=`<row r="${r}">${cs('A'+r,x.number,3)}${cs('B'+r,fmt(x.created_at),3)}${cs('C'+r,bn(x.from),3)}${cs('D'+r,bn(x.to),3)}${cs('E'+r,x.creator&&x.creator.full_name,3)}${cs('F'+r,x.decider&&x.decider.full_name,3)}${cs('G'+r,stt,3)}${cs('H'+r,k.product_name,3)}${cn('I'+r,k.unit_weight,4)}${cn('J'+r,k.quantity,7)}${cn('K'+r,k.unit_weight*k.quantity,4,`I${r}*J${r}`)}</row>`});
+const e=its.length+2,tr=e+1,tw=its.reduce((a,k)=>a+k.unit_weight*k.quantity,0),tq=its.reduce((a,k)=>a+k.quantity,0);
+rows+=`<row r="${tr}" ht="26" customHeight="1">${cs('A'+tr,t.total,5)}${'BCDEFGHI'.split('').map(c=>`<c r="${c}${tr}" s="5"/>`).join('')}${cn('J'+tr,tq,8,`SUM(J3:J${e})`)}${cn('K'+tr,tw,6,`SUM(K3:K${e})`)}</row>`;
+const W=[16,18,18,18,18,18,14,26,16,10,18],NS='xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"',R='http://schemas.openxmlformats.org/officeDocument/2006/relationships',D='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+const bd=`<border><left style="thin"><color rgb="FFBFCBE0"/></left><right style="thin"><color rgb="FFBFCBE0"/></right><top style="thin"><color rgb="FFBFCBE0"/></top><bottom style="thin"><color rgb="FFBFCBE0"/></bottom><diagonal/></border>`;
+const xf=(n,f,fl,b,al)=>`<xf numFmtId="${n}" fontId="${f}" fillId="${fl}" borderId="${b}" xfId="0" applyNumberFormat="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment ${al||'vertical="center"'}/></xf>`;
+const files=[
+{n:'[Content_Types].xml',d:D+`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`},
+{n:'_rels/.rels',d:D+`<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`},
+{n:'xl/workbook.xml',d:D+`<workbook ${NS} xmlns:r="${R}"><sheets><sheet name="Transfer" sheetId="1" r:id="rId1"/></sheets></workbook>`},
+{n:'xl/_rels/workbook.xml.rels',d:D+`<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${R}/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${R}/styles" Target="styles.xml"/></Relationships>`},
+{n:'xl/styles.xml',d:D+`<styleSheet ${NS}><numFmts count="1"><numFmt numFmtId="164" formatCode="#,##0.00"/></numFmts><fonts count="4"><font><sz val="11"/><name val="Arial"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Arial"/></font><font><b/><sz val="15"/><color rgb="FFFFFFFF"/><name val="Arial"/></font><font><b/><sz val="11"/><name val="Arial"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0755C9"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDDE8FA"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>${bd}</borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="9">${xf(0,0,0,0)}${xf(0,2,2,0,'horizontal="center" vertical="center"')}${xf(0,1,2,1,'horizontal="center" vertical="center" wrapText="1"')}${xf(0,0,0,1)}${xf(164,0,0,1)}${xf(0,3,3,1)}${xf(164,3,3,1)}${xf(1,0,0,1)}${xf(1,3,3,1)}</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`},
+{n:'xl/worksheets/sheet1.xml',d:D+`<worksheet ${NS}><sheetViews><sheetView workbookViewId="0"${L=='ar'?' rightToLeft="1"':''}/></sheetViews><cols>${W.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${rows}</sheetData><mergeCells count="1"><mergeCell ref="A1:K1"/></mergeCells></worksheet>`}];
+return zip(files)}
+function mkPdf(jp){const enc=new TextEncoder(),ch=[],off=[];let len=0;const add=d=>{const b=typeof d=='string'?enc.encode(d):d;ch.push(b);len+=b.length},n=jp.length;
+const obj=(i,b)=>{off[i]=len;add(i+' 0 obj\n'+b+'\nendobj\n')};add('%PDF-1.4\n');
+obj(1,'<< /Type /Catalog /Pages 2 0 R >>');obj(2,`<< /Type /Pages /Count ${n} /Kids [${jp.map((_,k)=>(3+3*k)+' 0 R').join(' ')}] >>`);
+jp.forEach((p,k)=>{const g=3+3*k,c='q 595 0 0 842 0 0 cm /Im0 Do Q';obj(g,`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /XObject << /Im0 ${g+2} 0 R >> >> /Contents ${g+1} 0 R >>`);obj(g+1,`<< /Length ${c.length} >>\nstream\n${c}\nendstream`);
+off[g+2]=len;add(`${g+2} 0 obj\n<< /Type /XObject /Subtype /Image /Width ${p.w} /Height ${p.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${p.d.length} >>\nstream\n`);add(p.d);add('\nendstream\nendobj\n')});
+const xr=len,N=3+3*n;add(`xref\n0 ${N}\n0000000000 65535 f \n`);for(let i=1;i<N;i++)add(String(off[i]).padStart(10,'0')+' 00000 n \n');add(`trailer\n<< /Size ${N} /Root 1 0 R >>\nstartxref\n${xr}\n%%EOF`);return new Blob(ch,{type:'application/pdf'})}
+async function buildPdf(x){const t=tx(),rtl=L=='ar',W=1240,H=1754,M=70,pages=[],its=x.items||[];
+const img=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src='dreams-market-icon.webp'});
+let g,y;const F=(s,b)=>`${b?'bold ':''}${s}px Tahoma,Arial,"Noto Naskh Arabic",sans-serif`;
+const P=(s,o,yy,z={})=>{g.font=F(z.size||28,z.bold);g.fillStyle=z.color||'#172B4D';g.textAlign=z.c?'center':'start';g.textBaseline='middle';g.fillText(String(s==null?'':s),z.c?o:(rtl?W-M-o:M+o),yy)};
+const RX=(o,w)=>rtl?W-M-o-w:M+o,CC=(o,w)=>RX(o,w)+w/2;
+const np=first=>{const c=document.createElement('canvas');c.width=W;c.height=H;g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);g.direction=rtl?'rtl':'ltr';pages.push(c);g.fillStyle='#0755C9';g.fillRect(0,0,W,first?230:110);
+if(first){if(img)g.drawImage(img,rtl?W-M-170:M,30,170,170);const o=200;P('DREAMS MARKET',o,85,{size:56,bold:1,color:'#fff'});P('هايبر ماركت دريم',o,155,{size:38,color:'#fff'});y=270}else{P('DREAMS MARKET – '+x.number,0,55,{size:34,bold:1,color:'#fff'});y=150}};
+const colsD=[[0,60],[60,470],[530,190],[720,150],[870,230]];
+const th=()=>{g.fillStyle='#0755C9';g.fillRect(M,y,W-2*M,56);[['#',0],[t.product,1],[t.uw+' ('+t.kg+')',2],[t.qty,3],[t.total+' ('+t.kg+')',4]].forEach(([s,i])=>P(s,CC(...colsD[i]),y+28,{size:24,bold:1,color:'#fff',c:1}));y+=56};
+np(1);P(t.invoice,W/2,y+20,{size:46,bold:1,color:'#0755C9',c:1});y+=80;
+const stt={PENDING:t.pending,APPROVED:t.approved,REJECTED:t.rejected}[x.status];
+[[t.num+': '+x.number,t.date+': '+fmt(x.created_at)],[t.from+': '+bn(x.from),t.to+': '+bn(x.to)],[t.chef+': '+(x.creator&&x.creator.full_name||''),t.mgr+': '+(x.decider&&x.decider.full_name||'')],[t.st+': '+stt,'']].forEach(r=>{P(r[0],0,y+22,{size:28});P(r[1],560,y+22,{size:28});y+=54});y+=24;th();
+its.forEach((k,i)=>{if(y+56>1540){np(0);th()}g.fillStyle=i%2?'#F4F7FC':'#fff';g.fillRect(M,y,W-2*M,56);g.strokeStyle='#DDE4F0';g.strokeRect(M,y,W-2*M,56);
+P(i+1,CC(...colsD[0]),y+28,{size:24,c:1});P(k.product_name,colsD[1][0]+12,y+28,{size:25});P(nf(k.unit_weight),CC(...colsD[2]),y+28,{size:25,c:1});P(k.quantity,CC(...colsD[3]),y+28,{size:25,c:1});P(nf(k.total_weight),CC(...colsD[4]),y+28,{size:25,c:1});y+=56});
+if(y+120>1540){np(0)}g.fillStyle='#DDE4F0';g.fillRect(M,y,W-2*M,64);P(t.total,12,y+32,{size:28,bold:1});P(x.total_units,CC(...colsD[3]),y+32,{size:28,bold:1,c:1});P(nf(x.total_weight),CC(...colsD[4]),y+32,{size:28,bold:1,c:1});y+=64;
+if(y>1400)np(0);y=Math.max(y+60,1440);[[t.sig1,0],[t.sig2,560]].forEach(([s,o])=>{g.strokeStyle='#8FA3C4';g.strokeRect(RX(o,540),y,540,170);P(s,o+14,y+26,{size:24,bold:1,color:'#063B91'})});
+pages.forEach((c,i)=>{g=c.getContext('2d');g.direction=rtl?'rtl':'ltr';P('Serving communities since 2006 · خدمتكم منذ 2006'+(pages.length>1?'   '+(i+1)+'/'+pages.length:''),W/2,H-45,{size:22,color:'#6B7C99',c:1})});
+const jp=pages.map(c=>{const b=atob(c.toDataURL('image/jpeg',.92).split(',')[1]),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return{d:a,w:W,h:H}});return mkPdf(jp)}
+/* ---------- ui ---------- */
+function render(){const t=tx();document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-i]').forEach(e=>e.textContent=t[e.dataset.i]);document.querySelectorAll('[data-ph]').forEach(e=>e.placeholder=t[e.dataset.ph]);
+$('lang').textContent=L=='ar'?'EN':'عربي';$('lang0').textContent=L=='ar'?'English':'عربي';if(me){buildNav();go(tab||'list');renderForm();renderCur();renderList();renderBr()}}
+$('cs').onclick=()=>{const u=$('cu').value.trim().replace(/\/+$/,''),k=$('ck').value.trim();$('ae').textContent='';if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/i.test(u)||k.length<20){$('ae').textContent=tx().cfgbad;return}
+try{const p=JSON.parse(atob(k.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')));if(p.role=='service_role'){$('ae').textContent=tx().cfgsr;return}}catch(e){}
+localStorage.setItem('dm_cfg',JSON.stringify({url:u,key:k}));location.reload()};
+const sw=()=>{L=L=='ar'?'en':'ar';localStorage.setItem('lang',L);render()};$('lang').onclick=sw;$('lang0').onclick=sw;
+$('ab').onclick=login;$('pw').onkeydown=$('un').onkeydown=e=>{if(e.key=='Enter')login()};$('out').onclick=logout;$('sf').onchange=renderList;$('rf').onclick=loadAll;
+setInterval(()=>{if(me&&!document.hidden)loadAll()},20000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&me)loadAll()});
+render();boot();
+const sp=$('splash');if(sessionStorage.getItem('sp'))sp.classList.add('hide');else{sessionStorage.setItem('sp','1');setTimeout(()=>sp.classList.add('hide'),1800)}sp.onclick=()=>sp.classList.add('hide');
+if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
